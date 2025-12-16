@@ -1,0 +1,70 @@
+[theme]
+appearance_mode = "dark"
+color_theme = "blue"
+
+[layout]
+window_geometry = "1120x760"
+window_minsize = [980, 640]
+corner_radius = 18
+
+[text]
+app_title = "Mysterious Santa"
+tab_participant = "Participant"
+tab_helper = "Santa Helper"
+
+setup_title = "First-time setup"
+setup_body = "Set your name and ONE master password.\n⚠️ The password cannot be changed.\nIt encrypts your private key stored in the app config folder."
+
+password_title = "Master Password"
+password_body = "Enter master password"
+
+placeholder_name = "Your name (cannot be changed later)"
+placeholder_master_pw = "Master password"
+placeholder_confirm_pw = "Confirm master password"
+placeholder_password = "Password"
+
+btn_create = "Create"
+btn_cancel = "Cancel"
+btn_ok = "OK"
+
+participant_identity_title = "Your identity"
+label_name = "Name:"
+label_storage = "Storage:"
+participant_exclusions_title = "Exclusions"
+placeholder_exclude_one = "Exclude ONE person (optional)"
+btn_export_profile = "Export my profile (.ssprofile.json)"
+
+participant_assignment_title = "Assignment"
+btn_load_decrypt = "Load assignment & decrypt"
+assignment_hint = "Load your .ssassignment.json file and decrypt it.\n"
+
+helper_title = "Santa helper"
+btn_import_profiles = "Import profiles"
+btn_delete_selected = "Delete selected"
+btn_edit_exclusions = "Edit exclusion (one only)"
+label_pairing_mode = "Pairing mode:"
+btn_generate_export = "Generate + export assignments"
+helper_profiles_title = "Imported profiles"
+helper_empty = "No profiles yet."
+dash = "—"
+
+[colors]
+app_bg = "#111827"
+frame_bg = "#1F2937"
+text_main = "#F9FAFB"
+muted_text = "#9CA3AF"
+
+primary_btn = "#22C55E"
+primary_hover = "#16A34A"
+secondary_btn = "#3B82F6"
+secondary_hover = "#2563EB"
+
+cancel_btn = "#374151"
+cancel_hover = "#4B5563"
+danger_btn = "#B91C1C"
+danger_hover = "#991B1B"
+
+selected_border = "#22C55E"
+
+entry_bg = "#111827"
+entry_border = "#374151"

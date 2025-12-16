@@ -1,0 +1,70 @@
+[theme]
+appearance_mode = "dark"
+color_theme = "green"
+
+[layout]
+window_geometry = "1120x760"
+window_minsize = [980, 640]
+corner_radius = 18
+
+[text]
+app_title = "🎄🎅 Mysterious Santa — North Pole Edition"
+tab_participant = "🎁 Participant"
+tab_helper = "🧝 Santa Helper"
+
+setup_title = "🎄 First-time setup"
+setup_body = "Welcome to the North Pole!\n\nSet your name and ONE master password.\n⚠️ The password cannot be changed.\nIt encrypts your private key stored in the app config folder."
+
+password_title = "🔐 Master Password"
+password_body = "Ho-ho-hold on… enter the master password 🎅"
+
+placeholder_name = "Your name (cannot be changed later)"
+placeholder_master_pw = "Master password"
+placeholder_confirm_pw = "Confirm master password"
+placeholder_password = "Password"
+
+btn_create = "🎁 Create my Santa ID"
+btn_cancel = "❄ Cancel"
+btn_ok = "🎄 OK"
+
+participant_identity_title = "🎅 Your identity"
+label_name = "Name:"
+label_storage = "Storage:"
+participant_exclusions_title = "🚫 Exclusions"
+placeholder_exclude_one = "Exclude ONE person (optional)"
+btn_export_profile = "📨 Export my profile (.ssprofile.json)"
+
+participant_assignment_title = "🎁 Your Secret Assignment"
+btn_load_decrypt = "🔓 Load assignment & decrypt"
+assignment_hint = "Load your .ssassignment.json file and decrypt it.\n"
+
+helper_title = "🧝 Santa Helper Workshop"
+btn_import_profiles = "📥 Import profiles"
+btn_delete_selected = "🗑️ Delete selected"
+btn_edit_exclusions = "✏️ Edit exclusion (one only)"
+label_pairing_mode = "Pairing mode:"
+btn_generate_export = "🎲 Generate + export assignments"
+helper_profiles_title = "🎄 Imported profiles"
+helper_empty = "No profiles yet. Summon some elves! 🧝‍♂️"
+dash = "—"
+
+[colors]
+app_bg = "#0B1A14"
+frame_bg = "#11261D"
+text_main = "#FFF6E9"
+muted_text = "#CFE8DC"
+
+primary_btn = "#C62828"
+primary_hover = "#A81E1E"
+secondary_btn = "#2E7D32"
+secondary_hover = "#1E5E24"
+
+cancel_btn = "#2C3E37"
+cancel_hover = "#3A5248"
+danger_btn = "#B71C1C"
+danger_hover = "#8E1414"
+
+selected_border = "#FFD54F"
+
+entry_bg = "#0E221A"
+entry_border = "#2E7D32"
